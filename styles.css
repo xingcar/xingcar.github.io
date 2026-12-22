@@ -1,0 +1,142 @@
+:root {
+  color-scheme: light;
+  --background: #f7f8fa;
+  --text: #22262a;
+  --muted: #545e69;
+  --line: #d5dae0;
+  --accent: #264e79;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+
+.page {
+  --header-spacing: clamp(1.5rem, 5vw, 2.5rem);
+  --section-spacing: 1.75rem;
+  width: min(48rem, calc(100% - 2 * clamp(1.25rem, 5vw, 3rem)));
+  margin: clamp(2.5rem, 10vw, 6.5rem) auto 4rem;
+  padding-top: clamp(1.25rem, 4vw, 2rem);
+  border-top: 3px solid var(--accent);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(11rem, 0.35fr);
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(1.5rem, 6vw, 3.5rem);
+}
+
+.page-header {
+  padding-bottom: var(--header-spacing);
+  border-bottom: 1px solid var(--line);
+}
+
+.sidebar {
+  grid-area: 1 / 2 / span 2;
+}
+
+.profile-photo-placeholder {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  background: #edf0f3;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.35rem, 6vw, 4rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.affiliation {
+  margin-top: 0.65rem;
+  color: var(--muted);
+}
+
+h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+p {
+  max-width: 55ch;
+  margin: 0;
+}
+
+.bio {
+  padding-top: var(--section-spacing);
+}
+
+.links {
+  margin-top: calc(var(--header-spacing) + var(--section-spacing) + 1px);
+}
+
+.profile-links {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.bio section + section {
+  margin-top: var(--section-spacing);
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+@media (max-width: 35rem) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .page-header {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .sidebar {
+    display: contents;
+  }
+
+  .profile-photo-placeholder {
+    grid-row: 2;
+    width: min(8rem, 100%);
+    margin-block: 1.5rem var(--header-spacing);
+  }
+
+  .bio {
+    grid-row: 3;
+    border-top: 1px solid var(--line);
+  }
+
+  .links {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+  }
+}
