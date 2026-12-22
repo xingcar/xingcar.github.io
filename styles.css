@@ -112,7 +112,7 @@ a:focus-visible {
   outline-offset: 4px;
 }
 
-@media (max-width: 35rem) {
+@media (max-width: 60rem) {
   .page {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: none;
