@@ -79,6 +79,10 @@ p {
   padding-top: var(--section-spacing);
 }
 
+.advisor {
+  display: inline-block;
+}
+
 .links {
   margin-top: calc(var(--header-spacing) + var(--section-spacing) + 1px);
 }
@@ -105,12 +109,6 @@ a:hover {
 a:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
-}
-
-@media (min-width: 64rem) {
-  .advisor {
-    display: block;
-  }
 }
 
 @media (max-width: 35rem) {
