@@ -99,8 +99,19 @@ p {
   margin-top: 0.85rem;
 }
 
+.education-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.5rem;
+}
+
 .education-dates {
+  margin-inline-start: auto;
   color: var(--muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .bio section + section {
