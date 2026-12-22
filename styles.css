@@ -21,12 +21,12 @@ body {
 .page {
   --header-spacing: clamp(1.5rem, 5vw, 2.5rem);
   --section-spacing: 1.75rem;
-  width: min(59rem, calc(100% - 2 * clamp(1.25rem, 5vw, 3rem)));
+  width: min(58rem, calc(100% - 2 * clamp(1.25rem, 5vw, 3rem)));
   margin: clamp(2.5rem, 10vw, 6.5rem) auto 4rem;
   padding-top: clamp(1.25rem, 4vw, 2rem);
   border-top: 3px solid var(--accent);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 11.5rem;
+  grid-template-columns: minmax(0, 43rem) 11.5rem;
   grid-template-rows: auto 1fr;
   column-gap: clamp(1.5rem, 6vw, 3.5rem);
 }
@@ -72,16 +72,11 @@ h2 {
 }
 
 p {
-  max-width: 55ch;
   margin: 0;
 }
 
 .bio {
   padding-top: var(--section-spacing);
-}
-
-.about-intro {
-  max-width: none;
 }
 
 .links {
