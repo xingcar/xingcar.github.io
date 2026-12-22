@@ -99,6 +99,15 @@ p {
   margin-top: 0.85rem;
 }
 
+.education-degree {
+  color: var(--muted);
+}
+
+.education-degree strong {
+  margin-inline-end: 0.35em;
+  color: var(--accent);
+}
+
 .education-heading {
   display: flex;
   flex-wrap: wrap;
