@@ -112,12 +112,6 @@ a:focus-visible {
   outline-offset: 4px;
 }
 
-@media (min-width: 64rem) {
-  .advisor {
-    display: block;
-  }
-}
-
 @media (max-width: 35rem) {
   .page {
     grid-template-columns: minmax(0, 1fr);
