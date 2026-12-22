@@ -31,6 +31,11 @@ body {
   column-gap: clamp(1.5rem, 6vw, 3.5rem);
 }
 
+.page-header,
+.bio {
+  grid-column: 1;
+}
+
 .page-header {
   padding-bottom: var(--header-spacing);
   border-bottom: 1px solid var(--line);
@@ -72,16 +77,11 @@ h2 {
 }
 
 p {
-  max-width: 55ch;
   margin: 0;
 }
 
 .bio {
   padding-top: var(--section-spacing);
-}
-
-.about-intro {
-  max-width: none;
 }
 
 .links {
