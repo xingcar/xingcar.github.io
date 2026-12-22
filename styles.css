@@ -109,14 +109,14 @@ p {
 }
 
 .education-heading {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
   column-gap: 0.5rem;
 }
 
 .education-dates {
-  margin-inline-start: auto;
+  justify-self: end;
   color: var(--muted);
   font-size: 0.875rem;
   font-variant-numeric: tabular-nums;
@@ -171,5 +171,16 @@ a:focus-visible {
     margin-top: 1.5rem;
     padding-top: 1.25rem;
     border-top: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 26rem) {
+  .education-heading {
+    column-gap: 0.25rem;
+    font-size: clamp(0.75rem, 3.7vw, 1rem);
+  }
+
+  .education-dates {
+    font-size: clamp(0.75rem, 3.3vw, 0.875rem);
   }
 }
