@@ -99,20 +99,28 @@ p {
   margin-top: 0.85rem;
 }
 
+.education-degree,
+.education-heading {
+  display: grid;
+  align-items: baseline;
+  column-gap: 0.5rem;
+}
+
 .education-degree {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   color: var(--muted);
 }
 
 .education-degree strong {
-  margin-inline-end: 0.35em;
   color: var(--accent);
 }
 
+.education-degree span {
+  text-align: end;
+}
+
 .education-heading {
-  display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  align-items: baseline;
-  column-gap: 0.5rem;
 }
 
 .education-dates {
@@ -175,6 +183,7 @@ a:focus-visible {
 }
 
 @media (max-width: 26rem) {
+  .education-degree,
   .education-heading {
     column-gap: 0.25rem;
     font-size: clamp(0.75rem, 3.7vw, 1rem);
