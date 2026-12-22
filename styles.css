@@ -88,10 +88,19 @@ p {
   margin-top: calc(var(--header-spacing) + var(--section-spacing) + 1px);
 }
 
-.profile-links {
+.profile-links,
+.education-list {
   padding: 0;
   margin: 0;
   list-style: none;
+}
+
+.education-list li + li {
+  margin-top: 0.85rem;
+}
+
+.education-dates {
+  color: var(--muted);
 }
 
 .bio section + section {
